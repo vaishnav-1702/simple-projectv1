@@ -1,0 +1,62 @@
+body{
+    margin: 0;
+    color: #424242;
+    font-family: 'Inter', sans-serif;
+}
+.head-main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    box-shadow: 2px 1px 2px #eee;
+}
+.logo{
+    width: 130px;
+    /* margin-top: 18px; */
+}
+.main-nav a{
+    color: #387ed1;
+    text-decoration: none;
+   
+}
+.main-nav a:hover{
+    color: #424242;
+}
+.main-nav{
+    display: flex;
+    gap: 30px;
+}
+.main-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+h1{
+    font-size: 2.2rem;
+   margin-bottom: 10px;
+color: #424242;
+}
+.para-1{
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 30px;
+    color: #666;
+}
+.hero-image{
+    max-width: 800px;
+    margin-bottom:40px ;
+}
+.sign-btn{
+    background-color: #387ed1;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+.sign-btn:hover{
+    background-color: #2b62a4;
+   
+}
